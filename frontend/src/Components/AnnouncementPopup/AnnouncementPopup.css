@@ -1,0 +1,117 @@
+
+.gov-btn {
+  position: fixed;
+  bottom: 70px;   
+  right: 60px;    
+  width: 60px;
+  height: 60px;
+  background-color: #2563eb; 
+  border-radius: 50%;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35), 0 0 12px rgba(37, 99, 235, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  z-index: 1000;
+  border: none;
+  transition: transform 0.2s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gov-btn img {
+  width: 150px;  
+  height: 150px;
+}
+
+.gov-btn:hover {
+  background-color: #1e40af;
+  transform: scale(1.12);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4), 0 0 18px rgba(30, 64, 175, 0.8); /* Stronger glow on hover */
+}
+
+
+.gov-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1100;
+}
+
+/* Popup Box */
+.gov-popup {
+  background-color: #fff;
+  padding: 20px;
+  width: 90%;
+  max-width: 450px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4); 
+  animation: popupFade 0.3s ease-in-out;
+  text-align: left;
+}
+
+/* Popup Header */
+.gov-popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #eee;
+}
+
+.gov-popup-header h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #16331a;
+}
+
+.gov-close-btn {
+  font-size: 26px;
+  cursor: pointer;
+  color: #555;
+  transition: color 0.2s ease;
+}
+
+.gov-close-btn:hover {
+  color: #000;
+}
+
+/* Popup Content */
+.gov-popup-content {
+  margin-top: 12px;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.gov-popup-content ul {
+  padding-left: 20px;
+  margin: 0;
+  color: rgb(21, 119, 21);
+  font-weight: bold;
+}
+
+.gov-popup-content li {
+  font-size: 15px;
+  margin-bottom: 8px;
+  
+}
+.gov-popup-content span{
+  color: #000;
+}
+
+
+/* Smooth Popup Animation */
+@keyframes popupFade {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

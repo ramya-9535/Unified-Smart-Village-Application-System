@@ -1,0 +1,155 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #427841;
+ 
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  
+}
+
+h2 {
+  font-weight: bold;
+  color: #2d6606;
+}
+
+h3 {
+  font-weight: bold;
+  color: #007a33;
+}
+
+p {
+  color: #777;
+}
+
+.service, .impact, .mission {
+  background:#b5d2b4;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.service,  .stat, .point {
+  margin: 15px;
+  display: inline-block;
+  width: 26%;
+  vertical-align: top;
+  
+}
+
+.icon {
+  font-size: 30px;
+}
+
+
+.join-button {
+  background-color: #007a33;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.join-button:hover {
+  background-color: #005a24;
+}
+.services-wrapper {
+  overflow: hidden;
+  width: 100%;
+}
+
+.services {
+  display: flex;
+  gap: 20px;
+  animation: scroll 4s linear infinite;
+}
+
+.service {
+  flex: 0 0 300px; 
+  background: #b5d2b4;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.impact-section {
+  background: #c1dbb2;
+  padding: 30px;
+  text-align: center;
+}
+
+.impact-section h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #145214;
+}
+
+.impact-section p {
+  color:rgb(66, 69, 66);
+  max-width: 800px;
+  margin: 0 auto 40px;
+}
+
+
+.impact-content {
+  display: flex;
+  align-items: flex-start;   
+  gap: 30px;   
+}    
+
+.image-cont,
+.points {
+  flex: 1;                  
+}
+
+.image-cont img {
+  width: 100%;               
+  height: 250px;             
+  border-radius: 12px;
+  object-fit: cover;         
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+
+.point {
+  background: #427841;
+  padding: 20px; 
+  padding-top: 30px;            
+  border-radius: 10px;
+  font-size: 1.1rem;
+  text-align: left;        
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  color: honeydew;
+  width: 100%;              
+  box-sizing: border-box;    
+}
+
+
+.join-button {
+  margin-top: 30px;
+  padding: 12px 25px;
+  background: #1b6e1b;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.join-button:hover {
+  background: #155815;
+}

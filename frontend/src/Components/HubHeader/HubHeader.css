@@ -1,0 +1,81 @@
+.header {
+  width: 100%;
+  height: 34vw;
+  margin: 30px auto;
+  background-size: cover; /* or 'contain' if you prefer full image visibility */
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 20px;
+  position: relative;
+}
+
+
+
+.header-contents {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 1vw;
+  max-width: 50%;
+  bottom: 5%;
+  left: 6vw;
+  animation: fadeIn 3s ease-in-out;
+}
+.header-contents h2{
+  font-weight: 500;
+  color: white;
+  font-size: max(4vw,22px);
+  margin-bottom: 20px;
+}
+.header-contents p{
+  color: white;
+  font-size: 1.1vw;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.header-contents button{
+  border: none;
+  color: white;
+  font-weight: 500;
+  padding: 1vw 2.3vw;
+  background: linear-gradient(to right, #56ab2f, #a8e063);
+  font-size: max(1vw,13px);
+  border-radius: 50px;
+  cursor: pointer;
+  margin-left: 37%;
+}
+.header-contents button:hover{
+  background: green;
+}
+
+@media (max-width:1050px) {
+  
+  .header-contents{
+    max-width: 45%;
+  }
+  
+}
+@media (max-width:750px) {
+  
+  .header-contents {
+    max-width: 65%;
+  }
+  .header-contents p{
+    display: none;
+  }
+  .header-contents button{
+    padding: 2vw 4vw;
+  }
+  
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px); /* optional for slight upward motion */
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

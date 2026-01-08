@@ -1,0 +1,130 @@
+.notifications-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.bell-icon {
+  font-size: 22px; /* slightly smaller */
+  cursor: pointer;
+  position: relative;
+  color: #2c7a7b;
+  transition: transform 0.2s ease;
+  padding: 15px;
+}
+
+.bell-icon:hover {
+  transform: scale(1.2);
+}
+
+.notification-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background-color: red;
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 2px 5px;
+  border-radius: 50%;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.3);
+}
+
+.notifications-dropdown {
+  position: absolute;
+  top: 30px;
+  right: 0;
+  width: 280px;
+  max-height: 380px;
+  overflow-y: auto;
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  z-index: 1000;
+  padding: 12px;
+  animation: dropdownFade 0.2s ease-in-out;
+}
+
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.notifications-title {
+  font-size: 1.1rem;
+  color: #2c7a7b;
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.restriction-banner {
+  background-color: #ffe6e6;
+  border: 1px solid #ff4d4d;
+  padding: 10px;
+  border-radius: 8px;
+  color: #cc0000;
+  font-weight: 500;
+  margin-bottom: 12px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.no-notifications {
+  text-align: center;
+  font-style: italic;
+  color: #777;
+  margin-top: 10px;
+  font-size: 0.85rem;
+}
+
+.notification-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.notification-item {
+  padding: 8px 10px;
+  border-bottom: 1px solid #eee;
+  border-radius: 8px;
+  background-color: #fafafa;
+  margin-bottom: 6px;
+  transition: all 0.2s ease-in-out;
+}
+
+.notification-item.unseen {
+  background-color: #e8f5e9;
+  border-left: 4px solid #2e7d32;
+  font-weight: 500;
+}
+
+.notification-item.seen {
+  color: #777;
+  background-color: #f5f5f5;
+}
+
+.notification-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.notification-content p {
+  margin: 0;
+  font-size: 0.88rem;
+  flex: 1;
+}
+
+.notification-date {
+  font-size: 0.72rem;
+  color: #aaa;
+  margin-left: 8px;
+  white-space: nowrap;
+}

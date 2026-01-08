@@ -1,0 +1,291 @@
+
+.card {
+    background:white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    min-height: 500px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+    color: #2e2e2e; 
+    width: 100%; 
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+    color: #2e7d32;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #cde5cd;
+    padding-bottom: 10px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 15px;
+
+}
+
+.input-card label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #1b3a1b;
+    font-size: 0.95em;
+    display: flex;
+    align-items: center;
+}
+
+.input-card input[type="number"] {
+    width: 100%;
+    padding: 12px 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: border-color 0.3s, background 0.3s;
+    color: #2e2e2e;
+}
+
+.input-card input[type="number"]:focus {
+    border-color: #4CAF50;
+    background-color: #f0fff0;
+    outline: none;
+}
+
+/* --- Buttons --- */
+.input-card button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 25px;
+    background-color: #4ec052;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.05em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.input-card button:hover:not(:disabled) {
+    background: linear-gradient(90deg, #81c784, #cddc39);
+    transform: scale(1.03);
+    color: #1b3a0f;
+}
+
+.input-card button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+
+.input-card {
+    flex: 1 1 40%; 	
+    min-width: 350px;
+    max-width: 100%; 
+}
+
+.results-card {
+    flex: 1 1 60%; 	
+    min-width: 400px;
+    border: 2px solid #81c784;
+    display: flex;
+    flex-direction: column;
+    background: #ceeeb9;
+    width: 100%;
+}
+.headh1{
+    color: #e8e3e3;
+
+
+}
+
+
+
+.recommendations-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    width: 100%;
+}
+
+.recommendations-list li {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 1.1em;
+    font-weight: bold;
+    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.3s, background 0.4s, border 0.3s;
+    color: #2e2e2e;
+}
+
+.recommendations-list li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    border: 2px solid #4CAF50;
+    background: linear-gradient(145deg, #c8f7c5, #f9f9d1, #ffd9b3);
+    color: #1b3a0f;
+}
+
+.recommendations-list .confidence {
+    font-size: 0.9em;
+    color: #2e7d32;
+    margin-top: 5px;
+    font-weight: 700;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Tabs --- */
+.tabs {
+    display: flex;
+    border-bottom: 2px solid #eee;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.tab-button {
+    padding: 10px 15px;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    font-weight: 600;
+    color: #000000;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s;
+}
+
+.tab-button.active {
+    color: #1b3a0f;
+    border-bottom: 3px solid #2e7d32;
+    background: linear-gradient(90deg, #f0fff0, #d0f0c0);
+    border-radius: 5px 5px 0 0;
+}
+
+.tab-content {
+    padding: 15px 0;
+}
+
+/* --- Fertility/Analysis --- */
+.fertility-status {
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    background: linear-gradient(90deg, #f0fff0, #e6f2e6);
+    border-radius: 8px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.fertility-item {
+    text-align: center;
+    padding: 0 10px;
+    transition: transform 0.3s;
+}
+
+.fertility-item:hover {
+    transform: scale(1.05);
+}
+
+.fertility-item strong {
+    display: block;
+    font-size: 1.5em;
+    color: #1b3a0f;
+    margin-bottom: 5px;
+}
+
+.status-low { color: #c62828; font-weight: bold; }
+.status-optimal { color: #2e7d32; font-weight: bold; }
+.status-high { color: #f9a825; font-weight: bold; }
+
+/* --- Tips --- */
+.tip-list {
+    list-style-type: none;
+    padding: 0;
+    text-align: left;
+    width: 100%;
+}
+
+.tip-list li {
+    margin-bottom: 15px;
+    background: #fffaf0;
+    padding: 10px 15px;
+    border-left: 4px solid #4CAF50;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, background 0.3s;
+    color: #3e3e3e;
+}
+
+.tip-list li:hover {
+    transform: translateX(5px);
+    background: linear-gradient(90deg, #f0fff0, #fff5e6);
+    color: #1b3a0f;
+}
+
+.download-report-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #388e3c;
+    color: white;
+    transition: all 0.4s ease;
+}
+
+.download-report-btn:hover {
+    background: linear-gradient(90deg, #4CAF50 0%, #FFD700 100%);
+    color: #333;
+    box-shadow: 0 4px 15px rgba(56, 142, 60, 0.4);
+    transform: translateY(-2px);
+}
+
+
+.download-report-btn svg {
+    margin-right: 8px;
+    transition: color 0.4s ease;
+}
+
+/* --- Media Queries (Component-specific) --- */
+@media (max-width: 1100px) {
+    .recommendations-list { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 900px) {
+    .input-card { width: 100%; max-width: 100%; }
+    .results-card { width: 100%; min-width: 300px; }
+}
+
+@media (max-width: 600px) {
+    .recommendations-list { grid-template-columns: 1fr; }
+    .fertility-status { flex-direction: column; gap: 15px; }
+}

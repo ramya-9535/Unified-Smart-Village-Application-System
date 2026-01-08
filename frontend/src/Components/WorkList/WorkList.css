@@ -1,0 +1,193 @@
+.worklist-container {
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.worklist h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #c4ccc3;
+}
+
+.worklist h2::after {
+  content: "";
+  display: block;
+  width: 50%;
+  height: 10px;
+  margin: 8px auto 0;
+  background: linear-gradient(90deg, #102c15, hsl(134, 59%, 47%));
+  border-radius: 10px;
+}
+
+.job-card {
+  background: rgb(160, 227, 172);
+  border-radius: 10px;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+  box-shadow: 1px 4px 12px rgba(40, 27, 27, 0.08);
+  transition: all 0.3s ease-in-out;
+  text-align: left;
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 2px 6px 18px rgba(40, 27, 27, 0.15);
+}
+
+.job-card h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.job-card p {
+  font-size: 0.95rem;
+  color: #201f1f;
+  margin: 6px 0;
+  line-height: 1.5;
+}
+
+.job-card p strong {
+  color: #2c3e50;
+}
+
+.job-card p:last-child {
+  font-weight: 500;
+  color: #0077ff;
+}
+
+.apply-button {
+  margin: 10px 8px 0 8px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: rgb(41, 41, 103);
+  color: white;
+}
+
+@media (min-width: 768px) {
+  .worklist-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+  }
+
+  .job-card {
+    margin: 0;
+  }
+}
+
+/* Popup */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s ease forwards;
+  z-index: 1000;
+}
+
+.popup-content {
+  background: rgb(160, 227, 172);
+  padding: 30px 25px;
+  border-radius: 16px;
+  text-align: left;
+  width: 320px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  transform: scale(0.8);
+  animation: scaleIn 0.3s ease forwards;
+  font-family: 'Arial', sans-serif;
+}
+
+.popup-content .con{
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  color: #122538;
+}
+
+.popup-content p {
+  margin: 6px 0;
+  color: #151414;
+  font-size: 0.95rem;
+}
+
+.popup-content button {
+  margin: 10px 8px 0 8px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.popup-content button:first-child {
+  background-color: #4CAF50; 
+  color: white;
+}
+
+.popup-content button:first-child:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+.popup-content button:last-child {
+  background-color: #f44336;
+  color: white;
+}
+
+.popup-content button:last-child:hover {
+  background-color: #e53935;
+  transform: scale(1.05);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* -------- New Styles for Search & Sections -------- */
+.search-bar {
+  width: 100%;
+  max-width: 800px;
+  padding: 10px 14px;
+  margin: 15px auto 30px auto;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  display: block;
+}
+
+.worklist h3 {
+  font-size: 1.8rem;
+  margin: 25px 0 15px 0;
+  color: #d1e8db;
+  text-align: left;
+  border-bottom: 2px solid #9aa69a;
+  padding-bottom: 5px;
+  font-weight: bold;
+}
+
+.local-jobs-section,
+.other-jobs-section {
+  margin-bottom: 40px;
+}
