@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import "./MyJobs.css";
+import "./Myjobs.css";
 
 const MyJobs = () => {
   const [jobs, setJobs] = useState([]);
