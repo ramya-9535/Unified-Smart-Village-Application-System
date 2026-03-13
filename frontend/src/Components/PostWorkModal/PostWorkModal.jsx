@@ -25,7 +25,7 @@ const PostWorkModal = ({ onClose }) => {
 
     try {
   
-      const res = await fetch(" http://localhost:4000api/works/post", {
+      const res = await fetch(" http://localhost:4000/api/works/post", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

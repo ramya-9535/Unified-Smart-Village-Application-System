@@ -75,7 +75,7 @@ const CropRecommender = () => {
         setErrorMessage(''); 
         setActiveTab('summary'); 
 
-      const API_URL = ' http://localhost:4000api/crop/recommend';
+      const API_URL = ' http://localhost:4000/api/crop/recommend';
 
 
         try {

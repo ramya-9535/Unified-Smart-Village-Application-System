@@ -29,7 +29,7 @@ const Agribot = () => {
     setMessages((prev) => [...prev, { sender: "user", text: input }]);
 
     try {
-      const response = await fetch(" http://localhost:4000api/chat", {
+      const response = await fetch(" http://localhost:4000/api/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ message: input }),

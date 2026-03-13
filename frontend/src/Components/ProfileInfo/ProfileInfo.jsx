@@ -12,7 +12,7 @@ const Profile = () => {
   const fetchUserProfile = async () => {
     try {
       const token = localStorage.getItem("token");
-      const res = await axios.get(" http://localhost:4000api/users/profile", {
+      const res = await axios.get(" http://localhost:4000/api/users/profile", {
         headers: { Authorization: `Bearer ${token}` },
       });
 
@@ -34,7 +34,7 @@ const fetchAppliedJobs = async () => {
   try {
     const token = localStorage.getItem("token");
     const res = await axios.get(
-      " http://localhost:4000api/users/applied-jobs",
+      " http://localhost:4000/api/users/applied-jobs",
       { headers: { Authorization: `Bearer ${token}` } }
     );
     setAppliedJobs(res.data);
@@ -59,7 +59,7 @@ const fetchAppliedJobs = async () => {
     try {
       const token = localStorage.getItem("token");
       const res = await axios.put(
-        ` http://localhost:4000api/users/${user._id}`,
+        ` http://localhost:4000/api/users/${user._id}`,
         formData,
         { headers: { Authorization: `Bearer ${token}` } }
       );

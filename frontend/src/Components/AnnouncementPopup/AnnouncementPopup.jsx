@@ -10,7 +10,7 @@ const GovSchemeButton = () => {
   const fetchAnnouncements = async () => {
     try {
       setLoading(true);
-      const response = await fetch(" http://localhost:4000api/announcements");
+      const response = await fetch(" http://localhost:4000/api/announcements");
       if (!response.ok) {
         throw new Error("Failed to fetch announcements");
       }

@@ -13,7 +13,7 @@ const WorkList = () => {
   useEffect(() => {
     const fetchWorks = async () => {
       try {
-        const res = await fetch(" http://localhost:4000api/works/all");
+        const res = await fetch(" http://localhost:4000/api/works/all");
         const data = await res.json();
 
         if (Array.isArray(data)) {
@@ -86,7 +86,7 @@ const WorkList = () => {
     const token = localStorage.getItem("token");
 
     try {
-      const res = await fetch(" http://localhost:4000api/applications", {
+      const res = await fetch(" http://localhost:4000/api/applications", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
