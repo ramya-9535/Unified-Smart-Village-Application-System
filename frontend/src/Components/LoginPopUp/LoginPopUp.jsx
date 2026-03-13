@@ -23,7 +23,7 @@ const LoginPopup = ({ setShowLogin }) => {
     e.preventDefault();
     try {
       if (currState === "Sign Up") {
-        await axios.post(" https://unified-smart-village-application-system.onrender.com/api/signup", {
+        await axios.post(" http://localhost:4000api/signup", {
           firstName: formData.firstName,
           lastName: formData.lastName,
           village: formData.village,
@@ -36,7 +36,7 @@ const LoginPopup = ({ setShowLogin }) => {
         alert("✅ Account created! Please login.");
         setCurrState("Login");
       } else {
-        const res = await axios.post(" https://unified-smart-village-application-system.onrender.com/api/login", {
+        const res = await axios.post(" http://localhost:4000api/login", {
           email: formData.email,
           password: formData.password,
         });

@@ -75,7 +75,7 @@ const CropRecommender = () => {
         setErrorMessage(''); 
         setActiveTab('summary'); 
 
-      const API_URL = ' https://unified-smart-village-application-system.onrender.com/api/crop/recommend';
+      const API_URL = ' http://localhost:4000api/crop/recommend';
 
 
         try {

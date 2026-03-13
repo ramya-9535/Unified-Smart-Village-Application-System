@@ -25,7 +25,7 @@ const MyJobs = () => {
 
   const fetchMyJobs = async () => {
     try {
-      const res = await fetch(" https://unified-smart-village-application-system.onrender.com/api/works/myjobs", {
+      const res = await fetch(" http://localhost:4000api/works/myjobs", {
         headers: { Authorization: `Bearer ${token}` },
       });
 
@@ -90,7 +90,7 @@ const submitRating = async (userId, workId) => {
   }
 
   try {
-    const res = await fetch(`https://unified-smart-village-application-system.onrender.com/api/rating/${userId}`, {
+    const res = await fetch(`http://localhost:4000api/rating/${userId}`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
