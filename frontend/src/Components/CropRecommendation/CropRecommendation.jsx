@@ -41,7 +41,7 @@ const NPKChart = ({ data }) => {
                 <YAxis label={{ value: 'Nutrient Value', angle: -90, position: 'insideLeft' }} />
                 <Tooltip />
                 <Legend />
-                {/* Visualizing Current vs. Optimal Max */}
+                
                 <Bar dataKey="Optimal_Max" fill="#a5d6a7" name="Optimal Max" />
                 <Bar dataKey="Current" fill="#388e3c" name="Current Level" />
             </BarChart>
@@ -58,7 +58,7 @@ const CropRecommender = () => {
         N: 90, P: 42, K: 43, temperature: 20.87, humidity: 82.0, ph: 6.5, rainfall: 202.93
     });
     const [recommendations, setRecommendations] = useState([]);
-    const [analysis, setAnalysis] = useState(null); // Stores detailed NPK, tips, etc.
+    const [analysis, setAnalysis] = useState(null); 
     const [loading, setLoading] = useState(false);
     const [errorMessage, setErrorMessage] = useState(''); 
     const [activeTab, setActiveTab] = useState('summary');
@@ -75,7 +75,7 @@ const CropRecommender = () => {
         setErrorMessage(''); 
         setActiveTab('summary'); 
 
-      const API_URL = 'http://127.0.0.1:4000/api/crop/recommend';
+      const API_URL = ' https://unified-smart-village-application-system.onrender.com/api/crop/recommend';
 
 
         try {

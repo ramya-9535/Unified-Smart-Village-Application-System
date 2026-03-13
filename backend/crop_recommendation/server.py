@@ -23,16 +23,16 @@ def get_analysis(crop_name, input_data):
     fertility_level = []
     prescriptive_tips = []
 
-    # 1. NPK and pH Analysis & Prescriptive Tips
+    
     for nutrient in ['N', 'P', 'K', 'pH']:
         current_value = input_data.get(nutrient)
         
-        # Safely get range, defaulting to a very wide range if key is missing
+      
         min_val, max_val = ranges.get(nutrient, [0, 100])
         status = 'Optimal'
         tips_list = []
         
-        if current_value is None: continue # Skip if data is missing (shouldn't happen with React validation)
+        if current_value is None: continue 
 
         if nutrient in ['N', 'P', 'K']:
             if current_value < min_val:

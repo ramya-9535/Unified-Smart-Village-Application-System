@@ -454,7 +454,7 @@ const TutorialPage = () => {
     
   ];
 
-  // ✅ Hero carousel logic
+
   const heroImages = [hero_bg2, hero1, hero2, hero3, hero4, hero5, hero6];
   const [currentHero, setCurrentHero] = useState(0);
 
@@ -482,7 +482,7 @@ const GovSchemeCarousel = () => {
     <div
       className="gov-scheme-carousel"
       style={{
-        // backgroundImage: `url(${bg})`,
+       
         backgroundSize: "cover",
         backgroundPosition: "center",
         borderRadius: "12px",

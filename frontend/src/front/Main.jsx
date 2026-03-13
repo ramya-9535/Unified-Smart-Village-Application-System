@@ -15,7 +15,7 @@ const Main = () => {
 
   return (
     <>
-      {/* Login popup overlay */}
+      
       {showLogin && <LoginPopUp setShowLogin={setShowLogin} />}
 
       <Router>

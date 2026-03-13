@@ -12,7 +12,7 @@ const Profile = () => {
   const fetchUserProfile = async () => {
     try {
       const token = localStorage.getItem("token");
-      const res = await axios.get("http://localhost:4000/api/users/profile", {
+      const res = await axios.get(" https://unified-smart-village-application-system.onrender.com/api/users/profile", {
         headers: { Authorization: `Bearer ${token}` },
       });
 
@@ -34,7 +34,7 @@ const fetchAppliedJobs = async () => {
   try {
     const token = localStorage.getItem("token");
     const res = await axios.get(
-      "http://localhost:4000/api/users/applied-jobs",
+      " https://unified-smart-village-application-system.onrender.com/api/users/applied-jobs",
       { headers: { Authorization: `Bearer ${token}` } }
     );
     setAppliedJobs(res.data);
@@ -59,7 +59,7 @@ const fetchAppliedJobs = async () => {
     try {
       const token = localStorage.getItem("token");
       const res = await axios.put(
-        `http://localhost:4000/api/users/${user._id}`,
+        ` https://unified-smart-village-application-system.onrender.com/api/users/${user._id}`,
         formData,
         { headers: { Authorization: `Bearer ${token}` } }
       );
@@ -144,7 +144,7 @@ const fetchAppliedJobs = async () => {
     const workDate = new Date(job.workDate);
     const now = new Date();
     const diffDays = (now - workDate) / (1000 * 60 * 60 * 24); // difference in days
-    return diffDays <= 5; // only keep jobs within 5 days after workDate
+    return diffDays <= 5; 
   }).length === 0 ? (
     <p>No applied jobs yet.</p>
   ) : (

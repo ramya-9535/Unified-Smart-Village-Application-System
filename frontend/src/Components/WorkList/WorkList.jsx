@@ -13,7 +13,7 @@ const WorkList = () => {
   useEffect(() => {
     const fetchWorks = async () => {
       try {
-        const res = await fetch("http://localhost:4000/api/works/all");
+        const res = await fetch(" https://unified-smart-village-application-system.onrender.com/api/works/all");
         const data = await res.json();
 
         if (Array.isArray(data)) {

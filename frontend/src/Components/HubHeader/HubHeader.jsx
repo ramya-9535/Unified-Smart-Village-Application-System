@@ -6,7 +6,7 @@ import PostWorkModal from "../PostWorkModal/PostWorkModal";
 const HubHeader = () => {
   const [showPostWork, setShowPostWork] = useState(false);
 
-  // ✅ get user from localStorage (or context if you have auth provider)
+  
   const user = JSON.parse(localStorage.getItem("user"));
 
   return (

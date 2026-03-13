@@ -90,7 +90,7 @@ const submitRating = async (userId, workId) => {
   }
 
   try {
-    const res = await fetch(`http://localhost:4000/api/rating/${userId}`, {
+    const res = await fetch(`https://unified-smart-village-application-system.onrender.com/api/rating/${userId}`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

@@ -23,7 +23,7 @@ const LoginPopup = ({ setShowLogin }) => {
     e.preventDefault();
     try {
       if (currState === "Sign Up") {
-        await axios.post("http://localhost:4000/api/signup", {
+        await axios.post(" https://unified-smart-village-application-system.onrender.com/api/signup", {
           firstName: formData.firstName,
           lastName: formData.lastName,
           village: formData.village,
@@ -36,17 +36,17 @@ const LoginPopup = ({ setShowLogin }) => {
         alert("✅ Account created! Please login.");
         setCurrState("Login");
       } else {
-        const res = await axios.post("http://localhost:4000/api/login", {
+        const res = await axios.post(" https://unified-smart-village-application-system.onrender.com/api/login", {
           email: formData.email,
           password: formData.password,
         });
 
-        // Store token + user
+        
         localStorage.setItem("token", res.data.token);
         localStorage.setItem("user", JSON.stringify(res.data.user));
 
         setShowLogin(false);
-        window.location.reload(); // Refresh navbar with user info
+        window.location.reload(); 
       }
     } catch (err) {
       alert(err.response?.data?.message || "Something went wrong");

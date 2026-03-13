@@ -1,6 +1,6 @@
 import React from "react";
 import './MiddleHome.css';
-import { assets } from "../../assets/assets"; // Corrected duplicate import
+import { assets } from "../../assets/assets"; 
 
 function MiddleHome({ setShowLogin }) {
   return (
