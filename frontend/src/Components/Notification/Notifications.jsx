@@ -14,10 +14,10 @@ const Notifications = () => {
 
     try {
       const [notifRes, profileRes] = await Promise.all([
-        fetch("http://localhost:4000/api/notifications/", {
+        fetch(" https://unified-smart-village-application-system.onrender.com/api/notifications/", {
           headers: { Authorization: `Bearer ${token}` },
         }),
-        fetch("http://localhost:4000/api/users/profile", {
+        fetch(" https://unified-smart-village-application-system.onrender.com/api/users/profile", {
           headers: { Authorization: `Bearer ${token}` },
         }),
       ]);
@@ -60,7 +60,7 @@ const Notifications = () => {
 
     if (unseenCount > 0 && token) {
       try {
-        await fetch("http://localhost:4000/api/notifications/mark-read", {
+        await fetch(" https://unified-smart-village-application-system.onrender.com/api/notifications/mark-read", {
           method: "PUT",
           headers: { Authorization: `Bearer ${token}` },
         });

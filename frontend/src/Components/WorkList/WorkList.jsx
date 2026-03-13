@@ -86,7 +86,7 @@ const WorkList = () => {
     const token = localStorage.getItem("token");
 
     try {
-      const res = await fetch("http://localhost:4000/api/applications", {
+      const res = await fetch(" https://unified-smart-village-application-system.onrender.com/api/applications", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

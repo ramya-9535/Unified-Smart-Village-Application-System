@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import "./MyJobs.css";
+import "./Myjobs.css";
 
 const MyJobs = () => {
   const [jobs, setJobs] = useState([]);
@@ -25,7 +25,7 @@ const MyJobs = () => {
 
   const fetchMyJobs = async () => {
     try {
-      const res = await fetch("http://localhost:4000/api/works/myjobs", {
+      const res = await fetch(" https://unified-smart-village-application-system.onrender.com/api/works/myjobs", {
         headers: { Authorization: `Bearer ${token}` },
       });
 
